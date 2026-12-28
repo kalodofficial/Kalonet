@@ -1,0 +1,10 @@
+{
+  "expo": {
+    "name": "KALONET",
+    "slug": "kalonet",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "kalonet",
+    "platforms": ["ios", "android"]
+  }
+}
