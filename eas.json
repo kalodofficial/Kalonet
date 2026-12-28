@@ -4,17 +4,20 @@
   },
   "build": {
     "production": {
+      "node": "22.18.0",
       "android": {
         "buildType": "apk"
       }
     },
     "preview": {
+      "node": "22.18.0",
       "distribution": "internal",
       "android": {
         "buildType": "apk"
       }
     },
     "development": {
+      "node": "22.18.0",
       "developmentClient": true,
       "distribution": "internal"
     }
